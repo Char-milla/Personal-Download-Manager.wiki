@@ -12,3 +12,14 @@ for the program to work, to add url's to the program use this template:
  description="",
 };
 ```
+
+so links.txt must look like this:
+
+```lua
+return {
+    {name="",
+     url="",
+     description="",
+};
+}
+```
